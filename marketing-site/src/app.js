@@ -110,7 +110,7 @@ function toast(message) {
   element.classList.add('is-visible');
   toastTimer = setTimeout(() => element.classList.remove('is-visible'), 3500);
 }
-const supportEmail = window.WAVE_CONFIG?.supportEmail || 'wavetransakt+support@gmail.com';
+const supportEmail = window.WAVE_CONFIG?.supportEmail || 'support@wavetransakt.com';
 $('#copy-email').addEventListener('click', async () => {
   try {
     await navigator.clipboard.writeText(supportEmail);

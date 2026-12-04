@@ -3,7 +3,7 @@
    YouTube example: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
    Leave empty to use the built-in illustrative walkthrough. */
 window.WAVE_CONFIG = {
-  contactEmail: "wavetransakt@gmail.com",
-  supportEmail: "wavetransakt+support@gmail.com",
+  contactEmail: "info@wavetransakt.com",
+  supportEmail: "support@wavetransakt.com",
   demoVideoUrl: ""
 };
